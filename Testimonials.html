@@ -1,10 +1,9 @@
 <!DOCTYPE html>
+<html lang="en">
 
 <head>
     <title>DoBu - Martial Arts | Testimonials</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- Include css / fonts / javascript -->
     <link rel="stylesheet" href="/assets/css/styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,65 +11,134 @@
 </head>
 
 <body>
-    <div class="nav justify-between">
-        <img class="col-container start left" src="assets/img/DoBu.png" style="height: 75px;">
-        <a href="index.html" class="col-container start col-page">Home</a>
-        <a href="classes.html" class="col-container start col-page">Classes</a>
-        <a href="membership.html" class="col-container start col-page">Membership</a>
-        <a href="timetable.html" class="col-container start col-page">Timetable</a>
-        <a href="instructors.html" class="col-container start col-page">Instructors</a>
-        <a href="facilities.html" class="col-container start col-page">Facilities</a>
-        <a href="contact.html" class="col-container start col-page">Contact Us</a>
-        <a href="about.html" class="col-container start col-page">About Us</a>
-        <a href="testimonials.html" class="col-container start col-page">Testimonials</a>
-    </div>
+    <!-- NAVBAR -->
+    <nav class="nav" id="mainNav">
+        <a href="index.html" class="nav-logo">
+            <img src="assets/img/DoBu.png" alt="DoBu Logo">
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false"
+            aria-controls="navLinks">
+            &#9776; Menu
+        </button>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="classes.html">Classes</a>
+            <a href="membership.html">Membership</a>
+            <a href="instructors.html">Instructors</a>
+            <a href="timetable.html">Timetable</a>
+            <a href="facilities.html">Facilities</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="about.html">About Us</a>
+            <a href="testimonials.html" class="active">Testimonials</a>
+        </div>
+    </nav>
 
-    <div class="opening">
+    <!-- PAGE INTRO -->
+    <div class="opening" style="padding: 36px 20px 10px;">
         <h2>Testimonials</h2>
-        <p>Hear from our satisfied students and discover how Dobu Martial Arts has helped them achieve their goals. Read
-            inspiring stories of personal growth, increased confidence, and improved fitness. </p>
+        <p>Hear from our students and discover how DoBu Martial Arts has helped them grow in confidence, fitness, and
+            discipline.</p>
     </div>
 
-    <div class="flex-container">
-        <div class="card card-huge">
-            <h4>Athlete</h4>
-            <center>
-                <div class="card-container">
-                    <img src="assets/img/martialArtsGuest.png">
-                </div>
-            </center>
-            <p>"Dobu Martial Arts has been an incredible experience for me. The instructors are knowledgeable and
-                supportive, and the classes are challenging yet fun. Since joining Dobu, I've not only improved my
-                physical fitness but also gained confidence and a sense of belonging. I highly recommend Dobu to anyone
-                looking to learn martial arts and become part of a great community." - Maria S.</p>
+    <!-- TESTIMONIAL CARDS -->
+    <div class="testimonials-grid">
+
+        <div class="testimonial-card">
+            <div class="testimonial-avatar">
+                <img src="assets/img/martialArtsGuest.png" alt="Maria S.">
+            </div>
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-quote">"DoBu Martial Arts has been an incredible experience for me. The instructors
+                are knowledgeable and supportive, and the classes are challenging yet fun. Since joining, I've improved
+                my fitness and gained confidence and a real sense of belonging."</p>
+            <div class="testimonial-author">
+                <span class="testimonial-name">Maria S.</span>
+                <span class="testimonial-role">Intermediate Member</span>
+            </div>
         </div>
 
-        <div class="card card-huge">
-            <h4>Athlete</h4>
-            <center>
-                <div class="card-container">
-                    <img src="assets/img/martialArtsGuest.png">
-                </div>
-            </center>
-            <p>"I enrolled my son in the kids' Taekwondo program at Dobu, and it's been one of the best decisions we've
-                made. He's learned valuable self-defense skills, improved his focus and discipline, and made great
-                friends. The instructors are fantastic with kids, creating a positive and encouraging learning
-                environment. We're so happy to be part of the Dobu family!" - John D.</p>
+        <div class="testimonial-card">
+            <div class="testimonial-avatar">
+                <img src="assets/img/martialArtsGuest.png" alt="John D.">
+            </div>
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-quote">"I enrolled my son in the kids' Taekwondo program and it's been one of the
+                best decisions we've made. He's learned self-defense skills, improved his focus, and made great friends.
+                The instructors are fantastic with kids."</p>
+            <div class="testimonial-author">
+                <span class="testimonial-name">John D.</span>
+                <span class="testimonial-role">Parent of Junior Member</span>
+            </div>
         </div>
+
+        <div class="testimonial-card">
+            <div class="testimonial-avatar">
+                <img src="assets/img/martialArtsGuest.png" alt="Sarah K.">
+            </div>
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-quote">"I came to DoBu with no martial arts experience and within six months I could
+                already see a huge difference in my strength, focus, and discipline. The community here is incredibly
+                welcoming and motivating."</p>
+            <div class="testimonial-author">
+                <span class="testimonial-name">Sarah K.</span>
+                <span class="testimonial-role">Beginner</span>
+            </div>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="testimonial-avatar">
+                <img src="assets/img/martialArtsGuest.png" alt="David M.">
+            </div>
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-quote">"Training at DoBu has completely changed how I approach challenges in everyday
+                life. Master Tanaka and the team genuinely care about each student's progress. I could not recommend
+                this place more highly."</p>
+            <div class="testimonial-author">
+                <span class="testimonial-name">David M.</span>
+                <span class="testimonial-role">Elite Member</span>
+            </div>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="testimonial-avatar">
+                <img src="assets/img/martialArtsGuest.png" alt="Lisa T.">
+            </div>
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-quote">"The private tuition sessions at DoBu are worth every penny. My instructor
+                tailored the sessions specifically to my goals and I progressed twice as fast as I expected. The
+                facilities are also excellent and always clean."</p>
+            <div class="testimonial-author">
+                <span class="testimonial-name">Lisa T.</span>
+                <span class="testimonial-role">Private Tuition Member</span>
+            </div>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="testimonial-avatar">
+                <img src="assets/img/martialArtsGuest.png" alt="James R.">
+            </div>
+            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-quote">"I have trained at several dojos over the years and DoBu stands out above the
+                rest. The level of instruction is elite, the atmosphere is positive, and the timetable is flexible
+                enough to fit around my work schedule."</p>
+            <div class="testimonial-author">
+                <span class="testimonial-name">James R.</span>
+                <span class="testimonial-role">Elite Member</span>
+            </div>
+        </div>
+
     </div>
 
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
+    <!-- CTA -->
+    <div class="classes-cta">
+        <p>Ready to start your own journey?</p>
+        <a href="membership.html" class="btn rounded">View Membership Plans</a>
+    </div>
 
-
-
+    <!-- FOOTER -->
     <div class="flex-container footer" style="background: #454545;">
         <div class="footer-card">
-            <div class="footer-col footer-col-brand">
+            <div class="footer-col logo-col">
                 <img src="assets/img/DoBu.png" alt="DoBu Logo" class="footer-logo-img">
                 <p class="footer-tagline">Empowering lives through martial arts.</p>
             </div>
@@ -115,14 +183,7 @@
         </div>
     </footer>
 
-    <script>
-        const navToggle = document.getElementById('navToggle');
-        const mainNav = document.getElementById('mainNav');
-        navToggle.addEventListener('click', function () {
-            const isOpen = mainNav.classList.toggle('nav-open');
-            navToggle.setAttribute('aria-expanded', isOpen);
-        });
-    </script>
+    <script src="/assets/js/script.js"></script>
 </body>
 
 </html>
