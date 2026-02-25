@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DoBu - Martial Arts | Classes</title>
+
+    <!-- Include css / fonts / javascript -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="nav justify-between">
+        <img class="col-container start left" src="assets/img/DoBu.png" style="height: 75px;">
+        <a href="index.html" class="col-container start col-page">Home</a>
+        <a href="classes.html" class="col-container start col-page">Classes</a>
+        <a href="membership.html" class="col-container start col-page">Membership</a>
+        <a href="timetable.html" class="col-container start col-page">Timetable</a>
+        <a href="instructors.html" class="col-container start col-page">Instructors</a>
+        <a href="facilities.html" class="col-container start col-page">Facilities</a>
+        <a href="contact.html" class="col-container start col-page">Contact Us</a>
+        <a href="about.html" class="col-container start col-page">About Us</a>
+        <a href="testimonials.html" class="col-container start col-page">Testimonials</a>
+    </div>
+
+    <div class="flex-container">
+        <div class="card card-huge">
+            <h1>Our Story</h1>
+            <div class="content-wrapper">
+                <div class="text-section">
+                    <p>
+                        Dobu Martial Arts was founded in 2010 by Master Kenji Tanaka, a renowned martial artist with over 30 years of experience. Master Tanaka's vision was to create a dojo where students of all ages and backgrounds could come together to learn martial arts, improve their physical fitness, and develop valuable life skills.
+                        <br><br>
+                        From its humble beginnings in a small studio, Dobu has grown into a thriving community of dedicated instructors and passionate students. Our mission is to empower individuals through the transformative power of martial arts, fostering self-confidence, discipline, and respect.
+                    </p>
+                    <button class="btn rounded" onclick="showInstructors()">Instructors</button>
+                    <button class="btn rounded" onclick="showFacilities()">Facilities</button>
+                </div>
+
+                <!-- Carousel with Dots -->
+                <div class="carousel-container">
+                    <div class="carousel-slide">
+                        <img src="assets/img/ourStory.jpeg" alt="Slide 1">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="assets/img/ourStory2.jpg" alt="Slide 2">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="assets/img/ourStory3.jpg" alt="Slide 3">
+                    </div>
+                </div>
+
+                <!-- Dots for Slide Progress -->
+                <div class="carousel-dots">
+                    <span class="dot" onclick="currentSlide(0)"></span>
+                    <span class="dot" onclick="currentSlide(1)"></span>
+                    <span class="dot" onclick="currentSlide(2)"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="flex-container footer">
+        <div class="footer-card">
+            <div class="footer-col footer-col-border">
+                <img src="assets/img/DoBu.png" style="height: 120px">
+            </div>
+
+            <div class="footer-col">
+                <div class="footer-links">
+                    <center><h4>Find Us Here</h4></center>
+                    <p>2290 Heavner Court, Ankeny, Iowa, 50021</p>
+                    <p>+1 712-577-6575</p>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <div class="footer-links">
+                    <h4>Martial Arts</h4>
+                    <ul>
+                        <li><a href="#" class="col-page">Classes</a></li>
+                        <li><a href="#" class="col-page">Membership</a></li>
+                        <li><a href="#" class="col-page">Timetable</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>About Us</h4>
+                    <ul>
+                        <li><a href="#" class="col-page">About Us</a></li>
+                        <li><a href="#" class="col-page">Facilities</a></li>
+                        <li><a href="#" class="col-page">Instructors</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="#" class="col-page">Contact Us</a></li>
+                        <li><a href="#" class="col-page">Testimonials</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-copyright">
+            <p>&copy; 2024 All Rights Reserved by Kevin Jeff Ouano.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="assets/js/carousel.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>DoBu - Martial Arts | Timetable</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS / Fonts -->
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- NAVBAR (keep same structure as other pages) -->
+    <div class="nav justify-between">
+        <img class="col-container start left" src="assets/img/DoBu.png" style="height: 75px;" alt="DoBu Logo">
+        <a href="index.html" class="col-container start col-page">Home</a>
+        <a href="classes.html" class="col-container start col-page">Classes</a>
+        <a href="membership.html" class="col-container start col-page">Membership</a>
+        <a href="instructors.html" class="col-container start col-page">Instructors</a>
+        <a href="timetable.html" class="col-container start col-page active">Timetable</a>
+        <a href="facilities.html" class="col-container start col-page">Facilities</a>
+        <a href="contact.html" class="col-container start col-page">Contact Us</a>
+        <a href="about.html" class="col-container start col-page">About Us</a>
+        <a href="testimonials.html" class="col-container start col-page">Testimonials</a>
+    </div>
+
+    <!-- INTRO -->
+    <div class="opening">
+        <h2>Timetable</h2>
+        <p>
+            Maximize your training with our weekly schedule. Find the best times for your preferred classes and stay
+            consistent on your martial arts journey.
+        </p>
+    </div>
+
+    <!-- TIMETABLE CARD -->
+    <div class="timetable-page-wrapper">
+        <div class="timetable-card">
+            <div class="timetable-header">
+                <h3>Current Weekly Schedule</h3>
+                <p>All classes run on a rolling schedule. Please arrive 10 minutes early to warm up and check in.</p>
+            </div>
+
+            <div class="timetable-image-wrap">
+                <img src="assets/img/timetable.png" alt="DoBu Martial Arts Timetable">
+            </div>
+
+            <div class="timetable-cta">
+                <p>Need help choosing a class level or time?</p>
+                <a href="classes.html" class="btn rounded">View Class Descriptions</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="flex-container footer" style="background: #454545;">
+        <div class="footer-card">
+            <div class="footer-col footer-col-brand">
+                <img src="assets/img/DoBu.png" alt="DoBu Logo" class="footer-logo-img">
+                <p class="footer-tagline">Empowering lives through martial arts.</p>
+            </div>
+            <div class="footer-col footer-col-info">
+                <div class="footer-links">
+                    <h4>Find Us Here</h4>
+                    <p>2290 Heavner Court, Ankeny,<br>Iowa, 50021</p>
+                    <p><a href="tel:+17125776575">+1 712-577-6575</a></p>
+                </div>
+            </div>
+            <div class="footer-col footer-col-links">
+                <div class="footer-links">
+                    <h4>Martial Arts</h4>
+                    <ul>
+                        <li><a href="classes.html">Classes</a></li>
+                        <li><a href="membership.html">Membership</a></li>
+                        <li><a href="timetable.html">Timetable</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>About</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="facilities.html">Facilities</a></li>
+                        <li><a href="instructors.html">Instructors</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-copyright">
+            <p>&copy; 2024 DoBu Martial Arts. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const navToggle = document.getElementById('navToggle');
+        const mainNav = document.getElementById('mainNav');
+        navToggle.addEventListener('click', function () {
+            const isOpen = mainNav.classList.toggle('nav-open');
+            navToggle.setAttribute('aria-expanded', isOpen);
+        });
+    </script>
+    <script src="/assets/js/script.js"></script>
+</body>
+
+</html>

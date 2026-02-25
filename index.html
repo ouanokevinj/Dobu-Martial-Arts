@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>DoBu - Martial Arts</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="/assets/js/script.js"></script>
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <nav class="nav" id="mainNav">
+        <a href="index.html" class="nav-logo">
+            <img src="assets/img/DoBu.png" alt="DoBu Logo">
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false"
+            aria-controls="navLinks">
+            &#9776; Menu
+        </button>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html" class="col-page">Home</a>
+            <a href="classes.html" class="col-page">Classes</a>
+            <a href="membership.html" class="col-page">Membership</a>
+            <a href="instructors.html" class="col-page">Instructors</a>
+            <a href="timetable.html" class="col-page">Timetable</a>
+            <a href="facilities.html" class="col-page">Facilities</a>
+            <a href="contact.html" class="col-page">Contact Us</a>
+            <a href="about.html" class="col-page">About Us</a>
+            <a href="testimonials.html" class="col-page">Testimonials</a>
+        </div>
+    </nav>
+
+    <!-- HERO BANNER -->
+    <div class="wrapper">
+        <img src="assets/img/martial arts homepage.jpg" class="banner" alt="DoBu Martial Arts">
+        <div class="overlay">
+            <h1>DoBu Martial Arts Training</h1>
+            <p>Master the art of self-defense</p>
+            <button class="btn rounded" onclick="enrollHome()">Enroll Now</button>
+        </div>
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <div class="line-block">
+        <p><b>About DoBu</b></p>
+    </div>
+
+    <div class="flex-container card-container">
+        <div class="card">
+            <h2>Mission</h2>
+            <div class="card-image">
+                <img src="/assets/img/ourStory2.jpg" alt="Our Mission">
+            </div>
+            <p>To empower individuals of all ages and abilities through disciplined martial arts training, fostering
+                physical fitness, mental resilience, and self-confidence. We are dedicated to creating a safe, inclusive
+                environment where students can learn, grow, and achieve their full potential.</p>
+        </div>
+
+        <div class="card">
+            <h2>Vision</h2>
+            <div class="card-image">
+                <img src="/assets/img/ourStory3.jpg" alt="Our Vision">
+            </div>
+            <p>To become the premier martial arts training center in our community, renowned for our commitment to
+                personal growth, physical wellness, and a culture of respect. Our goal is to inspire individuals to
+                embrace a lifelong journey of health, confidence, and self-defense skills.</p>
+        </div>
+
+        <div class="card">
+            <h2>Core Values</h2>
+            <div class="card-image">
+                <img src="/assets/img/arena.jpg" alt="Our Core Values">
+            </div>
+            <ul class="core-values">
+                <li><strong>Discipline:</strong> Self-discipline is the foundation of success in martial arts and in
+                    life.</li>
+                <li><strong>Excellence:</strong> We aim for excellence in our teaching, facilities, and the experience
+                    we provide.</li>
+                <li><strong>Growth:</strong> We encourage every student to challenge themselves and continually strive
+                    for improvement.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- WHY CHOOSE US SECTION -->
+    <div class="line-block">
+        <p><b>Why Choose Us?</b></p>
+    </div>
+
+    <div class="flex-container card-container why-section">
+        <div class="card card-huge why-text">
+            <h4>What Makes DoBu Unique?</h4>
+            <p>At DoBu Martial Arts, we pride ourselves on offering a unique training experience that empowers
+                individuals of all backgrounds. Our instructors are not only highly skilled martial artists but also
+                dedicated mentors who are passionate about helping you achieve your goals. We offer a diverse range of
+                classes, from traditional disciplines like Karate and Judo to modern self-defense techniques and fitness
+                programs. Our gym fosters a supportive and inclusive community where everyone feels welcome and
+                encouraged to reach their full potential.</p>
+        </div>
+
+        <div class="card card-huge why-grid">
+            <div class="grid-2x2">
+                <div>
+                    <img src="/assets/img/instructor.png" alt="icon" style="height: 25px; margin-bottom: 8px;">
+                    <h4>Learn from the Best</h4>
+                    <p>Our experienced instructors provide personalized guidance and support.</p>
+                </div>
+                <div>
+                    <img src="/assets/img/instructor.png" alt="icon" style="height: 25px; margin-bottom: 8px;">
+                    <h4>Find Your Perfect Fit</h4>
+                    <p>Choose from a variety of classes to match your interests and goals.</p>
+                </div>
+                <div>
+                    <img src="/assets/img/instructor.png" alt="icon" style="height: 25px; margin-bottom: 8px;">
+                    <h4>Positive Environment</h4>
+                    <p>Feel empowered and supported in our welcoming community.</p>
+                </div>
+                <div>
+                    <img src="/assets/img/instructor.png" alt="icon" style="height: 25px; margin-bottom: 8px;">
+                    <h4>Achieve Your Goals</h4>
+                    <p>Whether fitness, self-defense, or confidence — we'll help you get there.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="flex-container footer">
+        <div class="footer-card">
+            <div class="footer-col footer-col-brand">
+                <img src="assets/img/DoBu.png" alt="DoBu Logo" class="footer-logo-img">
+                <p class="footer-tagline">Empowering lives through martial arts.</p>
+            </div>
+
+            <div class="footer-col footer-col-info">
+                <div class="footer-links">
+                    <h4>Find Us Here</h4>
+                    <p>2290 Heavner Court, Ankeny,<br>Iowa, 50021</p>
+                    <p><a href="tel:+17125776575">+1 712-577-6575</a></p>
+                </div>
+            </div>
+
+            <div class="footer-col footer-col-links">
+                <div class="footer-links">
+                    <h4>Martial Arts</h4>
+                    <ul>
+                        <li><a href="classes.html">Classes</a></li>
+                        <li><a href="membership.html">Membership</a></li>
+                        <li><a href="timetable.html">Timetable</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>About</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="facilities.html">Facilities</a></li>
+                        <li><a href="instructors.html">Instructors</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-copyright">
+            <p>&copy; 2024 DoBu Martial Arts. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+
+    <script>
+        const navToggle = document.getElementById('navToggle');
+        const mainNav = document.getElementById('mainNav');
+        navToggle.addEventListener('click', function () {
+            const isOpen = mainNav.classList.toggle('nav-open');
+            navToggle.setAttribute('aria-expanded', isOpen);
+        });
+    </script>
+</body>
+
+</html>

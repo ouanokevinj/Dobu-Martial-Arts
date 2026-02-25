@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>DoBu - Martial Arts | Classes</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <nav class="nav" id="mainNav">
+        <a href="index.html" class="nav-logo">
+            <img src="assets/img/DoBu.png" alt="DoBu Logo">
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false"
+            aria-controls="navLinks">
+            &#9776; Menu
+        </button>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="classes.html" class="active">Classes</a>
+            <a href="membership.html">Membership</a>
+            <a href="instructors.html">Instructors</a>
+            <a href="timetable.html">Timetable</a>
+            <a href="facilities.html">Facilities</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="about.html">About Us</a>
+            <a href="testimonials.html">Testimonials</a>
+        </div>
+    </nav>
+
+    <!-- PAGE INTRO -->
+    <div class="opening" style="padding: 36px 20px 10px;">
+        <h2>Classes Offered</h2>
+        <p>Discover your inner strength and unlock your potential at DoBu Martial Arts. Our diverse range of classes
+            caters to all ages and skill levels — from traditional martial arts like Karate and Judo to dynamic
+            self-defense techniques and fitness training.</p>
+    </div>
+
+    <!-- CLASSES  -->
+    <div class="flex-container classes-grid">
+
+        <div class="class-card">
+            <div class="class-card-header">
+                <span class="class-icon">🥋</span>
+                <h4>Beginner's Self Defence</h4>
+                <div class="class-price">£180</div>
+            </div>
+            <ul class="class-features">
+                <li>Learn practical self-defense techniques</li>
+                <li>Build confidence and awareness</li>
+                <li>Suitable for all fitness levels</li>
+            </ul>
+            <button class="btn rounded class-enroll-btn" onclick="enrollNow()">Enroll Now</button>
+        </div>
+
+        <div class="class-card">
+            <div class="class-card-header">
+                <span class="class-icon">🏋️</span>
+                <h4>Fitness Room Usage</h4>
+                <div class="class-price">£6 <span class="price-sub">/ visit</span></div>
+            </div>
+            <ul class="class-features">
+                <li>Access to modern gym equipment</li>
+                <li>Pay-as-you-go option</li>
+                <li>Enhance your fitness</li>
+            </ul>
+            <button class="btn rounded class-enroll-btn" onclick="enrollNow()">Enroll Now</button>
+        </div>
+
+        <div class="class-card">
+            <div class="class-card-header">
+                <span class="class-icon">🎯</span>
+                <h4>Personal Fitness Training</h4>
+                <div class="class-price">£35 <span class="price-sub">/ session</span></div>
+            </div>
+            <ul class="class-features">
+                <li>Personalized training plans</li>
+                <li>Expert one-on-one guidance</li>
+                <li>Maximize your results</li>
+            </ul>
+            <button class="btn rounded class-enroll-btn" onclick="enrollNow()">Enroll Now</button>
+        </div>
+
+    </div>
+
+    <!-- MEMBERSHIP CTA -->
+    <div class="classes-cta">
+        <p>Looking for ongoing training?</p>
+        <a href="membership.html" class="btn rounded">View Memberships</a>
+    </div>
+
+    <!-- ENROLLMENT MODAL -->
+    <div id="enrollmentModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()" aria-label="Close modal">&times;</button>
+            <h2>Enroll Now</h2>
+            <form id="enrollmentForm">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+1 000-000-0000" required>
+                </div>
+                <div class="form-group">
+                    <label for="age">Age</label>
+                    <input type="number" id="age" name="age" placeholder="Your age" required>
+                </div>
+                <div class="form-group">
+                    <label for="gender">Gender</label>
+                    <select id="gender" name="gender" required>
+                        <option value="">Select gender</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="paymentMethod">Payment Method</label>
+                    <select id="paymentMethod" name="paymentMethod" required>
+                        <option value="">Select payment method</option>
+                        <option value="Credit Card">Credit Card</option>
+                        <option value="Paypal">PayPal</option>
+                        <option value="Cash">Cash</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn rounded" style="width:100%; margin-top: 8px;">Submit
+                    Enrollment</button>
+            </form>
+            <p id="successMessage" class="success-message" style="display:none;">
+                Enrollment successful! Redirecting...
+            </p>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="flex-container footer" style="background: #454545;">
+        <div class="footer-card">
+            <div class="footer-col footer-col-brand">
+                <img src="assets/img/DoBu.png" alt="DoBu Logo" class="footer-logo-img">
+                <p class="footer-tagline">Empowering lives through martial arts.</p>
+            </div>
+            <div class="footer-col footer-col-info">
+                <div class="footer-links">
+                    <h4>Find Us Here</h4>
+                    <p>2290 Heavner Court, Ankeny,<br>Iowa, 50021</p>
+                    <p><a href="tel:+17125776575">+1 712-577-6575</a></p>
+                </div>
+            </div>
+            <div class="footer-col footer-col-links">
+                <div class="footer-links">
+                    <h4>Martial Arts</h4>
+                    <ul>
+                        <li><a href="classes.html">Classes</a></li>
+                        <li><a href="membership.html">Membership</a></li>
+                        <li><a href="timetable.html">Timetable</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>About</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="facilities.html">Facilities</a></li>
+                        <li><a href="instructors.html">Instructors</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-copyright">
+            <p>&copy; 2024 DoBu Martial Arts. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const navToggle = document.getElementById('navToggle');
+        const mainNav = document.getElementById('mainNav');
+        navToggle.addEventListener('click', function () {
+            const isOpen = mainNav.classList.toggle('nav-open');
+            navToggle.setAttribute('aria-expanded', isOpen);
+        });
+    </script>
+
+    <script src="/assets/js/enrollment.js"></script>
+    <script src="/assets/js/script.js"></script>
+</body>
+
+</html>

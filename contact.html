@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>DoBu - Martial Arts</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Include css / fonts / javascript -->
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="/assets/js/script.js"></script>
+</head>
+
+<body>
+    <div class="nav justify-between">
+        <img class="col-container start left" src="assets/img/DoBu.png" style="height: 75px;">
+        <a href="index.html" class="col-container start col-page">Home</a>
+        <a href="classes.html" class="col-container start col-page">Classes</a>
+        <a href="membership.html" class="col-container start col-page">Membership</a>
+        <a href="timetable.html" class="col-container start col-page">Timetable</a>
+        <a href="instructors.html" class="col-container start col-page">Instructors</a>
+        <a href="facilities.html" class="col-container start col-page">Facilities</a>
+        <a href="contact.html" class="col-container start col-page">Contact Us</a>
+        <a href="about.html" class="col-container start col-page">About Us</a>
+        <a href="testimonials.html" class="col-container start col-page">Testimonials</a>
+      </div>
+      
+      <div class="opening">
+        <h2>Contact</h2>
+        
+    </div>
+    <div class="flex-container">
+        <div class="card card-huge" style="max-width: 40%;">
+            <h3>Address</h3>
+            <p>2290 Heavner Court, Ankeny, Iowa, 50021</p>
+            <h3>Phone</h3>
+            <p>+1 712-577-6575</p>
+            <h3>Email</h3>
+            <p>contact@dobumartialarts.com</p>
+        </div>
+
+        <div class="card card-huge">
+            <form id="contact-form" onsubmit="submitContact(event)">
+                <h4>Name</h4>
+                <textarea id="name" class="small-textarea" required></textarea>
+                
+                <h4>Phone</h4>
+                <textarea id="phone" class="small-textarea" required></textarea>
+                
+                <h4>Email</h4>
+                <textarea id="email" class="small-textarea" required></textarea>
+                
+                <h4>Message</h4>
+                <textarea id="message" required></textarea>
+                
+                <button type="submit" class="btn rounded">Submit</button>
+            </form>
+            
+            <!-- Success message element -->
+            <div id="success-message" class="success-message" style="display: none;">
+                <p>Your form has been successfully sent!</p>
+            </div>
+        </div>
+        
+    </div>
+
+      <div class="flex-container footer">
+        <div class="footer-card">
+            <div class="footer-col footer-col-border">
+                <img src="assets/img/DoBu.png" style="height: 120px">
+            </div>
+
+            
+
+            <div class="footer-col">
+                <div class="footer-links">
+                    <center><h4>Find Us Here</h4></center>
+                    <p>2290 Heavner Court, Ankeny, Iowa, 50021</p> 
+                    <p>+1 712-577-6575</p> 
+                </div>
+            </div>
+    
+            <div class="footer-col">
+                <div class="footer-links">
+                    <h4>Martial Arts</h4>
+                    <ul>
+                        <li><a href="#" class="col-page">Classes</a></li>
+                        <li><a href="#" class="col-page">Membership</a></li>
+                        <li><a href="#" class="col-page">Timetable</a></li>
+                    </ul>
+                </div>
+    
+                <div class="footer-links">
+                    <h4>About Us</h4>
+                    <ul>
+                        <li><a href="#" class="col-page">About Us</a></li>
+                        <li><a href="#" class="col-page">Facilities</a></li>
+                        <li><a href="#" class="col-page">Instructors</a></li>
+                    </ul>
+                </div>
+    
+                <div class="footer-links">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="#" class="col-page">Contact Us</a></li>
+                        <li><a href="#" class="col-page">Testimonials</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div> 
+    </div>
+
+    <footer>
+        <div class="footer-copyright">
+            <p>&copy; 2024 All Rights Reserved by Kevin Jeff Ouano.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
