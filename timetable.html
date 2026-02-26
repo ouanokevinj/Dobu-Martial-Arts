@@ -13,19 +13,26 @@
 </head>
 
 <body>
-    <!-- NAVBAR (keep same structure as other pages) -->
-    <div class="nav justify-between">
-        <img class="col-container start left" src="assets/img/DoBu.png" style="height: 75px;" alt="DoBu Logo">
-        <a href="index.html" class="col-container start col-page">Home</a>
-        <a href="classes.html" class="col-container start col-page">Classes</a>
-        <a href="membership.html" class="col-container start col-page">Membership</a>
-        <a href="instructors.html" class="col-container start col-page">Instructors</a>
-        <a href="timetable.html" class="col-container start col-page active">Timetable</a>
-        <a href="facilities.html" class="col-container start col-page">Facilities</a>
-        <a href="contact.html" class="col-container start col-page">Contact Us</a>
-        <a href="about.html" class="col-container start col-page">About Us</a>
-        <a href="testimonials.html" class="col-container start col-page">Testimonials</a>
-    </div>
+    <nav class="nav" id="mainNav">
+        <a href="index.html" class="nav-logo">
+            <img src="assets/img/DoBu.png" alt="DoBu Logo">
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false"
+            aria-controls="navLinks">
+            &#9776; Menu
+        </button>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="classes.html">Classes</a>
+            <a href="membership.html">Membership</a>
+            <a href="instructors.html">Instructors</a>
+            <a href="timetable.html" class="active">Timetable</a>
+            <a href="facilities.html">Facilities</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="about.html">About Us</a>
+            <a href="testimonials.html">Testimonials</a>
+        </div>
+    </nav>
 
     <!-- INTRO -->
     <div class="opening">

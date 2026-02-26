@@ -183,6 +183,14 @@
         </div>
     </footer>
 
+    <script>
+        const navToggle = document.getElementById('navToggle');
+        const mainNav = document.getElementById('mainNav');
+        navToggle.addEventListener('click', function () {
+            const isOpen = mainNav.classList.toggle('nav-open');
+            navToggle.setAttribute('aria-expanded', isOpen);
+        });
+    </script>
     <script src="/assets/js/script.js"></script>
 </body>
 

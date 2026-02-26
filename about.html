@@ -174,9 +174,17 @@
             <p>&copy; 2024 DoBu Martial Arts. All Rights Reserved.</p>
         </div>
     </footer>
-
-    <script src="/assets/js/carousel.js"></script>
+    <script>
+        const navToggle = document.getElementById('navToggle');
+        const mainNav = document.getElementById('mainNav');
+        navToggle.addEventListener('click', function () {
+            const isOpen = mainNav.classList.toggle('nav-open');
+            navToggle.setAttribute('aria-expanded', isOpen);
+        });
+    </script>
     <script src="/assets/js/script.js"></script>
+    <script src="/assets/js/carousel.js"></script>
+
 </body>
 
 </html>
